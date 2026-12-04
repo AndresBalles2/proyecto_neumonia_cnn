@@ -1,0 +1,76 @@
+{
+  "modelo": "resnet50_conv4_conv5",
+  "umbral": 0.5607824921607971,
+  "metricas_test": {
+    "umbral": 0.5607824921607971,
+    "exactitud": 0.9166666666666666,
+    "precision": 0.8985849056603774,
+    "sensibilidad": 0.9769230769230769,
+    "especificidad": 0.8162393162393162,
+    "f1": 0.9361179361179361,
+    "TP": 381,
+    "TN": 191,
+    "FP": 43,
+    "FN": 9,
+    "roc_auc": 0.9720907297830375,
+    "auc_pr": 0.9812501377224963
+  },
+  "ic95_bootstrap_test": {
+    "f1": [
+      0.9183168316831684,
+      0.952830473865529
+    ],
+    "roc_auc": [
+      0.9579590547187726,
+      0.9830001660952152
+    ],
+    "sensibilidad": [
+      0.9611297235710604,
+      0.9897965674819545
+    ],
+    "especificidad": [
+      0.7672303053018945,
+      0.8618104260441746
+    ]
+  },
+  "modelos": {
+    "resnet50_conv5": {
+      "backbone": "resnet50",
+      "last_conv": "conv5_block3_out",
+      "path": "/content/drive/MyDrive/neumonia_cnn_outputs/models/resnet50_conv5.keras",
+      "minutos": 17.8,
+      "epocas": 17,
+      "epocas_fase1": 10,
+      "entrenables_fase2": 15478273,
+      "parametros": 24112513,
+      "val_auc": 0.9967952982923043,
+      "fase2_mejoro": true
+    },
+    "resnet50_conv4_conv5": {
+      "backbone": "resnet50",
+      "last_conv": "conv5_block3_out",
+      "path": "/content/drive/MyDrive/neumonia_cnn_outputs/models/resnet50_conv4_conv5.keras",
+      "minutos": 19.6,
+      "epocas": 17,
+      "epocas_fase1": 10,
+      "entrenables_fase2": 22566401,
+      "parametros": 24112513,
+      "val_auc": 0.9972166777555999,
+      "fase2_mejoro": true
+    },
+    "densenet121_conv5": {
+      "backbone": "densenet121",
+      "last_conv": "relu",
+      "path": "/content/drive/MyDrive/neumonia_cnn_outputs/models/densenet121_conv5.keras",
+      "minutos": 33.3,
+      "epocas": 25,
+      "epocas_fase1": 10,
+      "entrenables_fase2": 2392577,
+      "parametros": 7300161,
+      "val_auc": 0.9952428476380573,
+      "fase2_mejoro": true
+    }
+  },
+  "prueba_bordes_cambios": 103,
+  "brier_test": 0.0696803778224977
+}

@@ -1,0 +1,39 @@
+{
+  "modelo": "ResNet50 transferencia + fine-tuning",
+  "umbral_elegido_en_validacion": 0.7606934905052185,
+  "metricas_test": {
+    "umbral": 0.7606934905052185,
+    "exactitud": 0.907051282051282,
+    "precision": 0.8860465116279069,
+    "sensibilidad": 0.9769230769230769,
+    "especificidad": 0.7905982905982906,
+    "f1": 0.9292682926829269,
+    "TP": 381,
+    "TN": 185,
+    "FP": 49,
+    "FN": 9,
+    "roc_auc": 0.9702443567828183,
+    "auc_pr": 0.9801087233835614
+  },
+  "ic95_bootstrap_test": {
+    "f1": [
+      0.9099539040422371,
+      0.9466080922150084
+    ],
+    "roc_auc": [
+      0.9553046560455976,
+      0.9817760928241929
+    ],
+    "sensibilidad": [
+      0.9626530303030303,
+      0.9900006234413965
+    ],
+    "especificidad": [
+      0.7352791116446579,
+      0.8436055983412323
+    ]
+  },
+  "minutos_entrenamiento": 16.00595552921295,
+  "epocas_totales": 19,
+  "epocas_fase1": 10
+}
