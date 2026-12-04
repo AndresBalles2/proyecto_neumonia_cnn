@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 32,
+  "val_fraction": 0.2,
+  "backbone": "resnet50",
+  "weights": "imagenet",
+  "dense_units": 256,
+  "dropout": 0.3,
+  "l2": 0.0001,
+  "lr_head": 0.0003,
+  "epochs_head": 10,
+  "lr_finetune": 1e-05,
+  "epochs_finetune": 15,
+  "finetune_prefix": "conv5_",
+  "early_stopping_patience": 4,
+  "reduce_lr_patience": 2,
+  "aug_rotation": 0.03,
+  "aug_translation": 0.05,
+  "aug_zoom": 0.1,
+  "aug_contrast": 0.1,
+  "baseline_lr_size": 64,
+  "bootstrap_iters": 1000,
+  "mlp_hidden": [
+    256,
+    64
+  ],
+  "mlp_dropout": 0.3,
+  "mlp_lr": 0.001,
+  "mlp_epochs": 60,
+  "mlp_batch": 64,
+  "grid_units": [
+    64,
+    128,
+    256
+  ],
+  "grid_dropout": [
+    0.3,
+    0.5
+  ],
+  "grid_lr": [
+    0.001,
+    0.0003
+  ],
+  "grid_epochs": 30,
+  "run_resnet50_conv4": true,
+  "run_densenet121": true,
+  "mask_border": 0.12,
+  "center_margin": 0.15,
+  "class_weight": {
+    "NORMAL": 1.7694805194805194,
+    "PNEUMONIA": 0.69693094629156
+  },
+  "particiones": {
+    "train": 3815,
+    "val": 938,
+    "test": 624
+  },
+  "limpieza": {
+    "desarrollo_inicial": 5232,
+    "tras_quitar_duplicados": 5206,
+    "tras_quitar_solapamiento_con_test": 4753
+  },
+  "mejor_modelo": "resnet50_conv4_conv5",
+  "umbral": 0.5607824921607971
+}
