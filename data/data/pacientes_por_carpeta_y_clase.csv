@@ -1,0 +1,4 @@
+orig_split,NORMAL,PNEUMONIA
+test,225,202
+train,1211,1635
+val,8,7

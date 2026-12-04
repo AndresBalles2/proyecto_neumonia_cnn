@@ -1,0 +1,7 @@
+python=3.13.16
+tensorflow=2.21.0
+keras=3.13.2
+scikit-learn=1.6.1
+numpy=2.4.6
+pandas=2.2.3
+gpu=[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]

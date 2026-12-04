@@ -1,0 +1,26 @@
+{
+  "modelo": "resnet50_conv4_conv5",
+  "backbone": "resnet50",
+  "img_size": 224,
+  "threshold": 0.5607824921607971,
+  "last_conv": "conv5_block3_out",
+  "class_names": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "model_file": "modelo_final.keras",
+  "metricas_test": {
+    "umbral": 0.5608,
+    "exactitud": 0.9167,
+    "precision": 0.8986,
+    "sensibilidad": 0.9769,
+    "especificidad": 0.8162,
+    "f1": 0.9361,
+    "TP": 381,
+    "TN": 191,
+    "FP": 43,
+    "FN": 9,
+    "roc_auc": 0.9721,
+    "auc_pr": 0.9813
+  }
+}
